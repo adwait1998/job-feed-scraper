@@ -28,7 +28,6 @@ greenhouse:   # https://boards-api.greenhouse.io/v1/boards/<slug>/jobs
   - airtable
   - chime
   - flexport
-  - nerdwallet
   - scaleai
   - roblox
   - okta
@@ -37,26 +36,19 @@ greenhouse:   # https://boards-api.greenhouse.io/v1/boards/<slug>/jobs
   - waymo
   - toast
   - vercel
-  - grammarly
   - duolingo
   - fivetran
-  - dbtlabs
   - sofi
-  - anduril
+  - andurilindustries
   - webflow
   - faire
-  - thumbtack
   - nextdoor
   - gemini
-  - marqeta
   - peloton
   - squarespace
   - carta
-  - postman
   - nuro
-  - appliedintuition
   - verkada
-  - clickhouse
 
 ashby:        # https://api.ashbyhq.com/posting-api/job-board/<org>
   - openai
@@ -68,11 +60,14 @@ ashby:        # https://api.ashbyhq.com/posting-api/job-board/<org>
   - perplexity
   - cohere
   - replit
-  - cursor          # Anysphere; "anysphere" failed on 2026-12-05
   - elevenlabs
   - supabase
   - runway-ml
   - plaid
+  - applied
+  - clickhouse
+  - nerdwallet
+  - thumbtack
 
 lever:        # https://api.lever.co/v0/postings/<org>?mode=json
   - spotify

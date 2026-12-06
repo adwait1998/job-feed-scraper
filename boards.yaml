@@ -1,0 +1,101 @@
+# Boards the daily scraper reads in full. Edit freely: add a slug, push, done.
+# A board that fails (404, renamed slug) is logged in data/run_report.json and skipped.
+
+greenhouse:   # https://boards-api.greenhouse.io/v1/boards/<slug>/jobs
+  - databricks
+  - stripe
+  - anthropic
+  - airbnb
+  - lyft
+  - robinhood
+  - figma
+  - pinterest
+  - coinbase
+  - datadog
+  - cloudflare
+  - mongodb
+  - instacart
+  - samsara
+  - reddit
+  - gusto
+  - brex
+  - affirm
+  - doordashusa
+  - dropbox
+  - discord
+  - twilio
+  - asana
+  - airtable
+  - chime
+  - flexport
+  - nerdwallet
+  - scaleai
+  - roblox
+  - okta
+  - elastic
+  - gitlab
+  - waymo
+  - toast
+  - vercel
+  - grammarly
+  - duolingo
+  - fivetran
+  - dbtlabs
+  - sofi
+  - anduril
+  - webflow
+  - faire
+  - thumbtack
+  - nextdoor
+  - gemini
+  - marqeta
+  - peloton
+  - squarespace
+  - carta
+  - postman
+  - nuro
+  - appliedintuition
+  - verkada
+  - clickhouse
+
+ashby:        # https://api.ashbyhq.com/posting-api/job-board/<org>
+  - openai
+  - notion
+  - ramp
+  - linear
+  - confluent
+  - snowflake
+  - perplexity
+  - cohere
+  - replit
+  - cursor          # Anysphere; "anysphere" failed on 2026-12-05
+  - elevenlabs
+  - supabase
+  - runway-ml
+  - plaid
+
+lever:        # https://api.lever.co/v0/postings/<org>?mode=json
+  - spotify
+
+amazon:       # amazon.jobs JSON search, newest first
+  queries:
+    - data engineer
+    - software development engineer data
+    - data platform
+
+# Workday career sites expose a JSON search API (no JavaScript needed):
+#   POST https://<host>/wday/cxs/<tenant>/<site>/jobs
+# host/tenant/site come straight from the public careers URL
+#   https://<host>/<site>  e.g. https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite
+# If one fails on the first run, open that company's careers page and copy the URL parts.
+workday:
+  queries:
+    - data engineer
+    - data platform
+  sites:
+    - {company: NVIDIA, host: nvidia.wd5.myworkdayjobs.com, tenant: nvidia, site: NVIDIAExternalCareerSite}
+    - {company: Salesforce, host: salesforce.wd12.myworkdayjobs.com, tenant: salesforce, site: External_Career_Site}
+    - {company: Adobe, host: adobe.wd5.myworkdayjobs.com, tenant: adobe, site: external_experienced}
+    - {company: Intel, host: intel.wd1.myworkdayjobs.com, tenant: intel, site: External}
+    - {company: Workday, host: workday.wd5.myworkdayjobs.com, tenant: workday, site: Workday}
+    - {company: Capital One, host: capitalone.wd12.myworkdayjobs.com, tenant: capitalone, site: Capital_One}

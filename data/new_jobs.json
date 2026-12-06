@@ -1,97 +1,20 @@
 {
- "generated_at": "2026-12-06T12:56:11+00:00",
+ "generated_at": "2026-12-06T12:58:37+00:00",
  "days": 3,
- "count": 7,
+ "count": 1,
  "jobs": [
   {
-   "id": "ashby-openai-cc51d660-e03a-498f-bd45-44525ba3dffa",
-   "key": "openai|software engineer safety data flywheel",
-   "company": "openai",
-   "title": "Software Engineer, Safety Data Flywheel",
-   "location": "San Francisco (Remote)",
-   "url": "https://jobs.ashbyhq.com/openai/cc51d660-e03a-498f-bd45-44525ba3dffa",
-   "source": "Ashby",
-   "posted": "2026-12-04",
-   "board": "ashby:openai",
-   "employment": "FullTime",
-   "location_scope": "core"
-  },
-  {
-   "id": "amazon-10620651",
-   "key": "amazon com|software development engineer measurement ad tech and data science mads",
-   "company": "Amazon",
-   "title": "Software Development Engineer, Measurement, Ad Tech, and Data Science (MADS)",
-   "location": "Austin, Texas, USA",
-   "url": "https://www.amazon.jobs/en/jobs/10620651/software-development-engineer-measurement-ad-tech-and-data-science-mads",
-   "source": "Web",
-   "posted": "2026-12-04",
-   "board": "amazon:software development engineer data",
-   "location_scope": "core"
-  },
-  {
-   "id": "amazon-10621166",
-   "key": "amazon com|data engineer ii",
-   "company": "Amazon",
-   "title": "Data Engineer II",
-   "location": "Bellevue, Washington, USA",
-   "url": "https://www.amazon.jobs/en/jobs/10621166/data-engineer-ii",
-   "source": "Web",
-   "posted": "2026-12-04",
-   "board": "amazon:data engineer",
-   "location_scope": "core"
-  },
-  {
-   "id": "workday-capitalone-r1005583",
-   "key": "capital one|data engineer 4 auto data platforms",
-   "company": "Capital One",
-   "title": "Data Engineer 4, Auto Data Platforms",
-   "location": "Plano, TX",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Data-Engineer-4--Auto-Data-Platforms_R1005583-1",
-   "source": "Web",
-   "posted": "2026-12-04",
-   "board": "workday:capitalone",
-   "location_scope": "extended"
-  },
-  {
-   "id": "gh-instacart-8444149",
-   "key": "instacart|senior software engineer ii data infrastructure data governance and foundations team",
-   "company": "Instacart",
-   "title": "Senior Software Engineer II - Data Infrastructure, Data Governance and Foundations Team",
-   "location": "United States - Remote",
-   "url": "https://instacart.careers/job/?gh_jid=8444149",
+   "id": "gh-andurilindustries-5311919007",
+   "key": "anduril industries|product data engineer",
+   "company": "Anduril Industries",
+   "title": "Product Data Engineer",
+   "location": "Quincy, Massachusetts, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5311919007?gh_jid=5311919007",
    "source": "Greenhouse",
-   "posted": "2026-12-03",
-   "board": "gh:instacart",
+   "posted": "2026-12-04",
+   "board": "gh:andurilindustries",
    "date_is_first_published": true,
    "location_scope": "core"
-  },
-  {
-   "id": "gh-sofi-8223788003",
-   "key": "sofi|software engineer data platform",
-   "company": "SoFi",
-   "title": "Software Engineer, Data Platform",
-   "location": "Seattle, Washington",
-   "url": "https://sofi.com/careers/job/8223788003?gh_jid=8223788003",
-   "source": "Greenhouse",
-   "posted": "2026-12-03",
-   "board": "gh:sofi",
-   "date_is_first_published": true,
-   "location_scope": "core"
-  },
-  {
-   "id": "amazon-10620332",
-   "key": "amazon com|senior data engineer aws analytics engineering",
-   "company": "Amazon",
-   "title": "Senior Data Engineer, AWS Analytics Engineering",
-   "location": "Seattle, Washington, USA",
-   "url": "https://www.amazon.jobs/en/jobs/10620332/senior-data-engineer-aws-analytics-engineering",
-   "source": "Web",
-   "posted": "2026-12-03",
-   "board": "amazon:data platform",
-   "location_scope": "core",
-   "also_ids": [
-    "amazon-10620332"
-   ]
   }
  ]
 }

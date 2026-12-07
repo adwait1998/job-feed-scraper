@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-06T12:58:37+00:00",
+ "generated_at": "2026-12-07T04:17:31+00:00",
  "days": 3,
  "count": 1,
  "jobs": [
   {
-   "id": "gh-andurilindustries-5311919007",
-   "key": "anduril industries|product data engineer",
-   "company": "Anduril Industries",
-   "title": "Product Data Engineer",
-   "location": "Quincy, Massachusetts, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5311919007?gh_jid=5311919007",
+   "id": "gh-databricks-8967979002",
+   "key": "databricks|specialist solutions architect data engineering digital native business",
+   "company": "Databricks",
+   "title": "Specialist Solutions Architect - Data Engineering (Digital Native Business)",
+   "location": "United States",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002",
    "source": "Greenhouse",
    "posted": "2026-12-04",
-   "board": "gh:andurilindustries",
+   "board": "gh:databricks",
    "date_is_first_published": true,
    "location_scope": "core"
   }

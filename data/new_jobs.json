@@ -1,20 +1,34 @@
 {
- "generated_at": "2026-12-07T04:17:31+00:00",
+ "generated_at": "2026-12-08T01:58:22+00:00",
  "days": 3,
- "count": 1,
+ "count": 2,
  "jobs": [
   {
-   "id": "gh-databricks-8967979002",
-   "key": "databricks|specialist solutions architect data engineering digital native business",
-   "company": "Databricks",
-   "title": "Specialist Solutions Architect - Data Engineering (Digital Native Business)",
-   "location": "United States",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002",
-   "source": "Greenhouse",
-   "posted": "2026-12-04",
-   "board": "gh:databricks",
-   "date_is_first_published": true,
+   "id": "workday-workday-jr-0110956",
+   "key": "workday|software development engineer data cloud",
+   "company": "Workday",
+   "title": "Software Development Engineer - Data Cloud",
+   "location": "USA, CA, Pleasanton",
+   "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-Pleasanton/Software-Development-Engineer_JR-0110956",
+   "source": "Web",
+   "posted": "2026-12-08",
+   "board": "workday:workday",
    "location_scope": "core"
+  },
+  {
+   "id": "amazon-10620625",
+   "key": "amazon com|senior software development engineer aws analytics engineering",
+   "company": "Amazon",
+   "title": "Senior Software Development Engineer, AWS Analytics Engineering",
+   "location": "Seattle, Washington, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10620625/senior-software-development-engineer-aws-analytics-engineering",
+   "source": "Web",
+   "posted": "2026-12-07",
+   "board": "amazon:data platform",
+   "location_scope": "core",
+   "also_ids": [
+    "amazon-10620625"
+   ]
   }
  ]
 }

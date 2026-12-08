@@ -1,34 +1,6 @@
 {
- "generated_at": "2026-12-08T01:58:22+00:00",
+ "generated_at": "2026-12-08T08:13:09+00:00",
  "days": 3,
- "count": 2,
- "jobs": [
-  {
-   "id": "workday-workday-jr-0110956",
-   "key": "workday|software development engineer data cloud",
-   "company": "Workday",
-   "title": "Software Development Engineer - Data Cloud",
-   "location": "USA, CA, Pleasanton",
-   "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-Pleasanton/Software-Development-Engineer_JR-0110956",
-   "source": "Web",
-   "posted": "2026-12-08",
-   "board": "workday:workday",
-   "location_scope": "core"
-  },
-  {
-   "id": "amazon-10620625",
-   "key": "amazon com|senior software development engineer aws analytics engineering",
-   "company": "Amazon",
-   "title": "Senior Software Development Engineer, AWS Analytics Engineering",
-   "location": "Seattle, Washington, USA",
-   "url": "https://www.amazon.jobs/en/jobs/10620625/senior-software-development-engineer-aws-analytics-engineering",
-   "source": "Web",
-   "posted": "2026-12-07",
-   "board": "amazon:data platform",
-   "location_scope": "core",
-   "also_ids": [
-    "amazon-10620625"
-   ]
-  }
- ]
+ "count": 0,
+ "jobs": []
 }

@@ -1,48 +1,44 @@
 {
- "generated_at": "2026-12-08T23:32:02+00:00",
+ "generated_at": "2026-12-09T07:41:47+00:00",
  "days": 3,
  "count": 3,
  "jobs": [
   {
-   "id": "gh-pinterest-8402429",
-   "key": "pinterest|sr software engineer big data tvscientific",
-   "company": "Pinterest",
-   "title": "Sr. Software Engineer, Big Data, tvScientific",
-   "location": "San Francisco, CA, US; Remote, US",
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8402429",
-   "source": "Greenhouse",
-   "posted": "2026-12-08",
-   "board": "gh:pinterest",
-   "date_is_first_published": true,
+   "id": "ashby-snowflake-aed3879e-4337-469d-ae9a-97c9fd308f9a",
+   "key": "snowflake|analytics engineer",
+   "company": "snowflake",
+   "title": "Analytics Engineer",
+   "location": "US-CA-Dublin",
+   "url": "https://jobs.ashbyhq.com/snowflake/aed3879e-4337-469d-ae9a-97c9fd308f9a",
+   "source": "Ashby",
+   "posted": "2026-12-09",
+   "board": "ashby:snowflake",
+   "employment": "FullTime",
    "location_scope": "core"
   },
   {
-   "id": "gh-coinbase-8447396",
-   "key": "coinbase|data analytics engineer",
-   "company": "Coinbase",
-   "title": "Data Analytics Engineer",
-   "location": "Remote - USA",
-   "url": "https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396",
-   "source": "Greenhouse",
-   "posted": "2026-12-08",
-   "board": "gh:coinbase",
-   "date_is_first_published": true,
-   "location_scope": "core"
-  },
-  {
-   "id": "workday-capitalone-r1005590",
-   "key": "capital one|data engineer 4 real time data platform",
-   "company": "Capital One",
-   "title": "Data Engineer 4, Real-time Data Platform",
-   "location": "Plano, TX",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Data-Engineer-4--Real-time-Data-Platform_R1005590-2",
+   "id": "amazon-10624102",
+   "key": "amazon com|senior data engineer amazon leo prodops",
+   "company": "Amazon",
+   "title": "Senior Data Engineer, Amazon Leo ProdOps",
+   "location": "Bellevue, Washington, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10624102/senior-data-engineer-amazon-leo-prodops",
    "source": "Web",
-   "posted": "2026-12-08",
-   "board": "workday:capitalone",
-   "location_scope": "extended",
-   "also_ids": [
-    "workday-capitalone-r1005590"
-   ]
+   "posted": "2026-12-09",
+   "board": "amazon:data engineer",
+   "location_scope": "core"
+  },
+  {
+   "id": "workday-salesforce-jr363374",
+   "key": "salesforce|software engineering smts data remote",
+   "company": "Salesforce",
+   "title": "Software Engineering SMTS - Data (Remote)",
+   "location": "California - San Francisco",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-LMTS---Data--Remote-_JR363374",
+   "source": "Web",
+   "posted": "2026-12-09",
+   "board": "workday:salesforce",
+   "location_scope": "core"
   }
  ]
 }

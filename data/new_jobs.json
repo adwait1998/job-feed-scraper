@@ -1,19 +1,6 @@
 {
- "generated_at": "2026-12-10T02:59:08+00:00",
+ "generated_at": "2026-12-10T11:18:26+00:00",
  "days": 3,
- "count": 1,
- "jobs": [
-  {
-   "id": "amazon-10621984",
-   "key": "amazon com|data engineer ii amz26680 3",
-   "company": "Amazon",
-   "title": "Data Engineer II - AMZ26680.3",
-   "location": "Dallas, Texas, USA",
-   "url": "https://www.amazon.jobs/en/jobs/10621984/data-engineer-ii-amz26680-3",
-   "source": "Web",
-   "posted": "2026-12-07",
-   "board": "amazon:data engineer",
-   "location_scope": "extended"
-  }
- ]
+ "count": 0,
+ "jobs": []
 }

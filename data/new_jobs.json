@@ -1,44 +1,19 @@
 {
- "generated_at": "2026-12-09T07:41:47+00:00",
+ "generated_at": "2026-12-10T02:59:08+00:00",
  "days": 3,
- "count": 3,
+ "count": 1,
  "jobs": [
   {
-   "id": "ashby-snowflake-aed3879e-4337-469d-ae9a-97c9fd308f9a",
-   "key": "snowflake|analytics engineer",
-   "company": "snowflake",
-   "title": "Analytics Engineer",
-   "location": "US-CA-Dublin",
-   "url": "https://jobs.ashbyhq.com/snowflake/aed3879e-4337-469d-ae9a-97c9fd308f9a",
-   "source": "Ashby",
-   "posted": "2026-12-09",
-   "board": "ashby:snowflake",
-   "employment": "FullTime",
-   "location_scope": "core"
-  },
-  {
-   "id": "amazon-10624102",
-   "key": "amazon com|senior data engineer amazon leo prodops",
+   "id": "amazon-10621984",
+   "key": "amazon com|data engineer ii amz26680 3",
    "company": "Amazon",
-   "title": "Senior Data Engineer, Amazon Leo ProdOps",
-   "location": "Bellevue, Washington, USA",
-   "url": "https://www.amazon.jobs/en/jobs/10624102/senior-data-engineer-amazon-leo-prodops",
+   "title": "Data Engineer II - AMZ26680.3",
+   "location": "Dallas, Texas, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10621984/data-engineer-ii-amz26680-3",
    "source": "Web",
-   "posted": "2026-12-09",
+   "posted": "2026-12-07",
    "board": "amazon:data engineer",
-   "location_scope": "core"
-  },
-  {
-   "id": "workday-salesforce-jr363374",
-   "key": "salesforce|software engineering smts data remote",
-   "company": "Salesforce",
-   "title": "Software Engineering SMTS - Data (Remote)",
-   "location": "California - San Francisco",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-LMTS---Data--Remote-_JR363374",
-   "source": "Web",
-   "posted": "2026-12-09",
-   "board": "workday:salesforce",
-   "location_scope": "core"
+   "location_scope": "extended"
   }
  ]
 }

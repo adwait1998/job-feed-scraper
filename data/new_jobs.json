@@ -1,6 +1,44 @@
 {
- "generated_at": "2026-12-10T11:18:26+00:00",
+ "generated_at": "2026-12-11T05:52:04+00:00",
  "days": 3,
- "count": 0,
- "jobs": []
+ "count": 3,
+ "jobs": [
+  {
+   "id": "workday-salesforce-jr370566",
+   "key": "salesforce|analytics engineer",
+   "company": "Salesforce",
+   "title": "Analytics Engineer",
+   "location": "Texas - Austin",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Texas---Austin/Analytics-Engineer_JR370566",
+   "source": "Web",
+   "posted": "2026-12-11",
+   "board": "workday:salesforce",
+   "location_scope": "core"
+  },
+  {
+   "id": "workday-salesforce-jr370149",
+   "key": "salesforce|senior data engineer salesforce data health insights",
+   "company": "Salesforce",
+   "title": "Senior Data Engineer, Salesforce Data Health Insights",
+   "location": "California - San Francisco",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Senior-Data-Engineer--Salesforce-Data-Health-Insights_JR370149",
+   "source": "Web",
+   "posted": "2026-12-11",
+   "board": "workday:salesforce",
+   "location_scope": "core"
+  },
+  {
+   "id": "ashby-clickhouse-9e205698-0e50-42e5-8783-a79a7ff7efaa",
+   "key": "clickhouse|senior cloud data infrastructure engineer us remote",
+   "company": "clickhouse",
+   "title": "Senior Cloud Data Infrastructure Engineer (US Remote)",
+   "location": "United States (Remote)",
+   "url": "https://jobs.ashbyhq.com/clickhouse/9e205698-0e50-42e5-8783-a79a7ff7efaa",
+   "source": "Ashby",
+   "posted": "2026-12-10",
+   "board": "ashby:clickhouse",
+   "employment": "FullTime",
+   "location_scope": "core"
+  }
+ ]
 }

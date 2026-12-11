@@ -1,43 +1,19 @@
 {
- "generated_at": "2026-12-11T05:52:04+00:00",
+ "generated_at": "2026-12-11T12:02:46+00:00",
  "days": 3,
- "count": 3,
+ "count": 1,
  "jobs": [
   {
-   "id": "workday-salesforce-jr370566",
-   "key": "salesforce|analytics engineer",
-   "company": "Salesforce",
-   "title": "Analytics Engineer",
-   "location": "Texas - Austin",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Texas---Austin/Analytics-Engineer_JR370566",
-   "source": "Web",
+   "id": "gh-fivetran-8221933003",
+   "key": "fivetran|sr analytics engineer r d",
+   "company": "Fivetran ",
+   "title": "Sr. Analytics Engineer - R&D",
+   "location": "PHL - Remote",
+   "url": "https://www.fivetran.com/careers/job?gh_jid=8221933003",
+   "source": "Greenhouse",
    "posted": "2026-12-11",
-   "board": "workday:salesforce",
-   "location_scope": "core"
-  },
-  {
-   "id": "workday-salesforce-jr370149",
-   "key": "salesforce|senior data engineer salesforce data health insights",
-   "company": "Salesforce",
-   "title": "Senior Data Engineer, Salesforce Data Health Insights",
-   "location": "California - San Francisco",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Senior-Data-Engineer--Salesforce-Data-Health-Insights_JR370149",
-   "source": "Web",
-   "posted": "2026-12-11",
-   "board": "workday:salesforce",
-   "location_scope": "core"
-  },
-  {
-   "id": "ashby-clickhouse-9e205698-0e50-42e5-8783-a79a7ff7efaa",
-   "key": "clickhouse|senior cloud data infrastructure engineer us remote",
-   "company": "clickhouse",
-   "title": "Senior Cloud Data Infrastructure Engineer (US Remote)",
-   "location": "United States (Remote)",
-   "url": "https://jobs.ashbyhq.com/clickhouse/9e205698-0e50-42e5-8783-a79a7ff7efaa",
-   "source": "Ashby",
-   "posted": "2026-12-10",
-   "board": "ashby:clickhouse",
-   "employment": "FullTime",
+   "board": "gh:fivetran",
+   "date_is_first_published": true,
    "location_scope": "core"
   }
  ]

@@ -29,7 +29,7 @@
   "gh:brex": 285,
   "gh:carta": 64,
   "gh:chime": 74,
-  "gh:cloudflare": 553,
+  "gh:cloudflare": 552,
   "gh:coinbase": 243,
   "gh:databricks": 802,
   "gh:datadog": 405,
@@ -56,7 +56,7 @@
   "gh:reddit": 183,
   "gh:robinhood": 188,
   "gh:roblox": 259,
-  "gh:samsara": 315,
+  "gh:samsara": 314,
   "gh:scaleai": 162,
   "gh:sofi": 60,
   "gh:squarespace": 22,
@@ -67,28 +67,15 @@
   "gh:verkada": 350,
   "gh:waymo": 332,
   "gh:webflow": 0,
-  "lever:spotify": 0,
-  "workday:capitalone:data engineer": 140,
-  "workday:salesforce:data engineer": 140
+  "lever:spotify": 0
  },
  "counts": {
-  "fresh": 14,
-  "location_ok": 137,
+  "fresh": 12,
+  "location_ok": 134,
   "new": 0,
-  "title_ok": 180,
-  "total": 15985
+  "title_ok": 168,
+  "total": 15703
  },
- "failed": {
-  "workday:adobe:data engineer": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs",
-  "workday:adobe:data platform": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs",
-  "workday:capitalone:data platform": "HTTPError: 500 Server Error: Internal Server Error for url: https://capitalone.wd12.myworkdayjobs.com/wday/cxs/capitalone/Capital_One/jobs",
-  "workday:intel:data engineer": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs",
-  "workday:intel:data platform": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs",
-  "workday:nvidia:data engineer": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
-  "workday:nvidia:data platform": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
-  "workday:salesforce:data platform": "HTTPError: 500 Server Error: Internal Server Error for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs",
-  "workday:workday:data engineer": "HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs",
-  "workday:workday:data platform": "HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs"
- },
- "ran_at": "2026-12-12T12:20:21+00:00"
+ "failed": {},
+ "ran_at": "2026-12-12T13:43:16+00:00"
 }

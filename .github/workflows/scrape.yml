@@ -2,10 +2,9 @@ name: scrape-job-boards
 
 on:
   schedule:
-    # Arizona is UTC-7 all year. 05:17 AZ (before the 06:43 AM Claude run)
-    # and 16:17 AZ (before the 17:43 PM run). GitHub cron can start late by up to ~30 min.
-    - cron: "17 12 * * *"
-    - cron: "17 23 * * *"
+    # Every 30 minutes. GitHub cron can start late by several minutes. Workday is only
+    # polled on the two runs at 12:17 and 23:17 UTC (see the Scrape step); it rate-limits hard.
+    - cron: "17,47 * * * *"
   workflow_dispatch:
     inputs:
       bootstrap:
@@ -33,7 +32,12 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python -m pytest -q
       - name: Scrape
-        run: python scraper.py ${{ inputs.bootstrap && '--bootstrap' || '' }}
+        run: |
+          ARGS=""
+          if [ "${{ inputs.bootstrap }}" = "true" ]; then ARGS="--bootstrap"; fi
+          H=$(date -u +%H)
+          if [ "$H" != "12" ] && [ "$H" != "23" ]; then ARGS="$ARGS --skip-workday"; fi
+          python scraper.py $ARGS
       - name: Commit results
         run: |
           git config user.name "job-feed-bot"

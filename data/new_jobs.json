@@ -1,19 +1,6 @@
 {
- "generated_at": "2026-12-12T05:51:56+00:00",
+ "generated_at": "2026-12-12T12:20:21+00:00",
  "days": 3,
- "count": 1,
- "jobs": [
-  {
-   "id": "amazon-10627022",
-   "key": "amazon com|data engineer",
-   "company": "Amazon",
-   "title": "Data Engineer",
-   "location": "Bellevue, Washington, USA",
-   "url": "https://www.amazon.jobs/en/jobs/10627022/data-engineer",
-   "source": "Web",
-   "posted": "2026-12-11",
-   "board": "amazon:data engineer",
-   "location_scope": "core"
-  }
- ]
+ "count": 0,
+ "jobs": []
 }

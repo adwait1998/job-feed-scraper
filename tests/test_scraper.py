@@ -132,7 +132,24 @@ def test_end_to_end(env):
     assert "gh:broken" in rep["failed"]
     # second run: nothing new, state persisted
     out2, _ = run(env)
-    assert out2["count"] == 0
+    assert out2["new_this_run"] == 0
+    # rolling window: the same five postings are still listed, flagged with first_seen
+    assert out2["count"] == 5 and all("first_seen" in j for j in out2["jobs"])
+
+
+def test_rolling_window_expires(env):
+    run(env)
+    p = env / "state/recent.json"
+    old = json.loads(p.read_text())
+    old[0]["first_seen"] = "2020-01-01T00:00:00+00:00"
+    p.write_text(json.dumps(old))
+    out, _ = run(env)
+    assert out["count"] == 4
+
+
+def test_skip_workday(env):
+    out, _ = run(env, "--skip-workday")
+    assert "workday-nvidia-jr123" not in {j["id"] for j in out["jobs"]}
 
 
 def test_bootstrap_marks_all(env):

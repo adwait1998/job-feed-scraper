@@ -5,7 +5,8 @@ Reads every board in boards.yaml in full (public JSON APIs, no browser), keeps
 data-engineering titles in allowed US locations posted in the last N days,
 drops anything already in state/seen.json, and writes:
 
-  data/new_jobs.json      postings that are new since the last run (what Claude scores)
+  data/new_jobs.json      postings first seen in the last 24 hours (rolling window; what Claude scores).
+                          'new_this_run' says how many were new in this run. Each job has first_seen.
   data/run_report.json    per-board counts and failures
   state/seen.json         every posting id ever emitted (so nothing repeats)
 
@@ -32,6 +33,7 @@ ROOT = Path(__file__).resolve().parent
 UA = {"User-Agent": "job-feed-scraper/1.0 (personal job search; contact via repo)"}
 TIMEOUT = 30
 TODAY = dt.datetime.now(dt.timezone.utc).date()
+RECENT_HOURS = 24
 
 # ---------------------------------------------------------------- filters ----
 
@@ -250,6 +252,8 @@ def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--days", type=int, default=3)
     ap.add_argument("--bootstrap", action="store_true")
+    ap.add_argument("--skip-workday", action="store_true",
+                    help="skip the Workday sites this run (they rate-limit hard when polled every 30 min)")
     ap.add_argument("--config", default=str(ROOT / "boards.yaml"))
     args = ap.parse_args(argv)
 
@@ -263,7 +267,7 @@ def main(argv=None):
         tasks.append((f"lever:{o}", fetch_lever, (o,)))
     for q in (cfg.get("amazon") or {}).get("queries", []):
         tasks.append((f"amazon:{q}", fetch_amazon, (q, args.days)))
-    wd = cfg.get("workday") or {}
+    wd = {} if args.skip_workday else (cfg.get("workday") or {})
     for site in wd.get("sites", []):
         for q in wd.get("queries", []):
             tasks.append((f"workday:{site['tenant']}:{q}", fetch_workday, (site, q, args.days)))
@@ -325,8 +329,30 @@ def main(argv=None):
     report["counts"] = counts
     (ROOT / "data").mkdir(exist_ok=True)
     (ROOT / "state").mkdir(exist_ok=True)
+    # Rolling window: keep every posting first seen in the last RECENT_HOURS so a consumer that
+    # only looks every few hours still sees them. Consumers dedupe on id/key.
+    for j in new:
+        j["first_seen"] = report["ran_at"]
+    recent_path = ROOT / "state" / "recent.json"
+    try:
+        prev = json.loads(recent_path.read_text()) if recent_path.exists() else []
+    except ValueError:
+        prev = []
+    now = dt.datetime.fromisoformat(report["ran_at"])
+    cutoff = now - dt.timedelta(hours=RECENT_HOURS)
+    new_ids = {j["id"] for j in new}
+    keep = []
+    for j in prev:
+        try:
+            if j["id"] not in new_ids and dt.datetime.fromisoformat(j["first_seen"]) >= cutoff:
+                keep.append(j)
+        except (KeyError, ValueError):
+            continue
+    recent = new + keep
+    recent_path.write_text(json.dumps(recent))
     (ROOT / "data" / "new_jobs.json").write_text(json.dumps(
-        {"generated_at": report["ran_at"], "days": args.days, "count": len(new), "jobs": new}, indent=1))
+        {"generated_at": report["ran_at"], "days": args.days, "count": len(recent),
+         "new_this_run": len(new), "jobs": recent}, indent=1))
     (ROOT / "data" / "run_report.json").write_text(json.dumps(report, indent=1, sort_keys=True))
     seen_path.write_text(json.dumps({"ids": sorted(seen_ids), "keys": sorted(seen_keys)}))
     print(json.dumps({"counts": counts, "failed": list(report["failed"])}, indent=1))

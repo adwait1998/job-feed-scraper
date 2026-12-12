@@ -1,19 +1,18 @@
 {
- "generated_at": "2026-12-11T12:02:46+00:00",
+ "generated_at": "2026-12-12T05:51:56+00:00",
  "days": 3,
  "count": 1,
  "jobs": [
   {
-   "id": "gh-fivetran-8221933003",
-   "key": "fivetran|sr analytics engineer r d",
-   "company": "Fivetran ",
-   "title": "Sr. Analytics Engineer - R&D",
-   "location": "PHL - Remote",
-   "url": "https://www.fivetran.com/careers/job?gh_jid=8221933003",
-   "source": "Greenhouse",
+   "id": "amazon-10627022",
+   "key": "amazon com|data engineer",
+   "company": "Amazon",
+   "title": "Data Engineer",
+   "location": "Bellevue, Washington, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10627022/data-engineer",
+   "source": "Web",
    "posted": "2026-12-11",
-   "board": "gh:fivetran",
-   "date_is_first_published": true,
+   "board": "amazon:data engineer",
    "location_scope": "core"
   }
  ]

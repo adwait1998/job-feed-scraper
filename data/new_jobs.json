@@ -1,9 +1,22 @@
 {
- "generated_at": "2026-12-15T06:34:33+00:00",
+ "generated_at": "2026-12-16T02:39:12+00:00",
  "days": 3,
- "count": 6,
- "new_this_run": 6,
+ "count": 7,
+ "new_this_run": 1,
  "jobs": [
+  {
+   "id": "amazon-10630313",
+   "key": "amazon com|data engineer ii aws product bi",
+   "company": "Amazon",
+   "title": "Data Engineer II, AWS Product BI",
+   "location": "Seattle, Washington, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10630313/data-engineer-ii-aws-product-bi",
+   "source": "Web",
+   "posted": "2026-12-15",
+   "board": "amazon:data engineer",
+   "location_scope": "core",
+   "first_seen": "2026-12-16T02:39:12+00:00"
+  },
   {
    "id": "ashby-openai-e9551d67-d247-483f-8e5b-1d6002ce9f3a",
    "key": "openai|data engineer capacity analysis tooling",

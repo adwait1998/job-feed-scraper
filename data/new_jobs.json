@@ -1,9 +1,49 @@
 {
- "generated_at": "2026-12-16T13:44:45+00:00",
+ "generated_at": "2026-12-16T21:56:06+00:00",
  "days": 3,
- "count": 1,
- "new_this_run": 0,
+ "count": 4,
+ "new_this_run": 3,
  "jobs": [
+  {
+   "id": "gh-roblox-8445237",
+   "key": "roblox|senior software engineer data platform orchestration",
+   "company": "Roblox",
+   "title": "Senior Software Engineer, Data Platform Orchestration",
+   "location": "San Mateo, CA, United States",
+   "url": "https://careers.roblox.com/jobs/8445237?gh_jid=8445237",
+   "source": "Greenhouse",
+   "posted": "2026-12-16",
+   "board": "gh:roblox",
+   "date_is_first_published": true,
+   "location_scope": "core",
+   "first_seen": "2026-12-16T21:56:06+00:00"
+  },
+  {
+   "id": "amazon-10631323",
+   "key": "amazon com|data engineer ii aws security aws compliance security assurance dea",
+   "company": "Amazon",
+   "title": "Data Engineer II, AWS Security, AWS Compliance & Security Assurance DEA",
+   "location": "New York, New York, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10631323/data-engineer-ii-aws-security-aws-compliance-security-assurance-dea",
+   "source": "Web",
+   "posted": "2026-12-16",
+   "board": "amazon:data engineer",
+   "location_scope": "core",
+   "first_seen": "2026-12-16T21:56:06+00:00"
+  },
+  {
+   "id": "amazon-10631461",
+   "key": "amazon com|data engineer secure third party tools",
+   "company": "Amazon",
+   "title": "Data Engineer, Secure Third-Party Tools",
+   "location": "Seattle, Washington, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10631461/data-engineer-secure-third-party-tools",
+   "source": "Web",
+   "posted": "2026-12-16",
+   "board": "amazon:data engineer",
+   "location_scope": "core",
+   "first_seen": "2026-12-16T21:56:06+00:00"
+  },
   {
    "id": "amazon-10630313",
    "key": "amazon com|data engineer ii aws product bi",

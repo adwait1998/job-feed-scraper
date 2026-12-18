@@ -1,9 +1,25 @@
 {
- "generated_at": "2026-12-18T08:49:00+00:00",
+ "generated_at": "2026-12-18T15:44:15+00:00",
  "days": 3,
- "count": 4,
- "new_this_run": 0,
+ "count": 5,
+ "new_this_run": 1,
  "jobs": [
+  {
+   "id": "amazon-10632155",
+   "key": "amazon com|robotics data engineer frontier ai robotics far",
+   "company": "Amazon",
+   "title": "Robotics Data Engineer, Frontier AI & Robotics (FAR)",
+   "location": "San Francisco, California, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10632155/robotics-data-engineer-frontier-ai-robotics-far",
+   "source": "Web",
+   "posted": "2026-12-18",
+   "board": "amazon:data engineer",
+   "location_scope": "core",
+   "also_ids": [
+    "amazon-10632154"
+   ],
+   "first_seen": "2026-12-18T15:44:15+00:00"
+  },
   {
    "id": "gh-databricks-8694082002",
    "key": "databricks|specialist solutions architect data engineering warehousing",

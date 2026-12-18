@@ -1,9 +1,23 @@
 {
- "generated_at": "2026-12-17T23:36:16+00:00",
+ "generated_at": "2026-12-18T02:43:54+00:00",
  "days": 3,
- "count": 3,
- "new_this_run": 2,
+ "count": 4,
+ "new_this_run": 1,
  "jobs": [
+  {
+   "id": "gh-databricks-8694082002",
+   "key": "databricks|specialist solutions architect data engineering warehousing",
+   "company": "Databricks",
+   "title": "Specialist Solutions Architect - Data Engineering & Warehousing",
+   "location": "United States",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8694082002",
+   "source": "Greenhouse",
+   "posted": "2026-12-17",
+   "board": "gh:databricks",
+   "date_is_first_published": true,
+   "location_scope": "core",
+   "first_seen": "2026-12-18T02:43:54+00:00"
+  },
   {
    "id": "workday-salesforce-jr363304",
    "key": "salesforce|software engineering smts site reliability engineering data infrastructure",

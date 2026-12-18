@@ -1,9 +1,22 @@
 {
- "generated_at": "2026-12-18T20:05:02+00:00",
+ "generated_at": "2026-12-18T23:39:48+00:00",
  "days": 3,
- "count": 5,
+ "count": 4,
  "new_this_run": 1,
  "jobs": [
+  {
+   "id": "amazon-10632509",
+   "key": "amazon com|data engineer ii advertising marketing performance intelligence",
+   "company": "Amazon",
+   "title": "Data Engineer II, Advertising & Marketing Performance Intelligence",
+   "location": "Seattle, Washington, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10632509/data-engineer-ii-advertising-marketing-performance-intelligence",
+   "source": "Web",
+   "posted": "2026-12-18",
+   "board": "amazon:data engineer",
+   "location_scope": "core",
+   "first_seen": "2026-12-18T23:39:48+00:00"
+  },
   {
    "id": "gh-toast-8494903",
    "key": "toast|senior analytics engineer product analytics",
@@ -47,35 +60,6 @@
    "date_is_first_published": true,
    "location_scope": "core",
    "first_seen": "2026-12-18T02:43:54+00:00"
-  },
-  {
-   "id": "workday-salesforce-jr363304",
-   "key": "salesforce|software engineering smts site reliability engineering data infrastructure",
-   "company": "Salesforce",
-   "title": "Software Engineering SMTS \u2013 Site Reliability Engineering (Data Infrastructure)",
-   "location": "California - San Francisco",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-SMTS_JR363304-1",
-   "source": "Web",
-   "posted": "2026-12-17",
-   "board": "workday:salesforce",
-   "location_scope": "core",
-   "also_ids": [
-    "workday-salesforce-jr363304"
-   ],
-   "first_seen": "2026-12-17T23:36:16+00:00"
-  },
-  {
-   "id": "workday-capitalone-r1007551",
-   "key": "capital one|data engineer 4",
-   "company": "Capital One",
-   "title": "Data Engineer 4",
-   "location": "Chicago, IL",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Chicago-IL/Data-Engineer-4_R1007551-1",
-   "source": "Web",
-   "posted": "2026-12-14",
-   "board": "workday:capitalone",
-   "location_scope": "extended",
-   "first_seen": "2026-12-17T23:36:16+00:00"
   }
  ]
 }

@@ -1,9 +1,23 @@
 {
- "generated_at": "2026-12-18T15:44:15+00:00",
+ "generated_at": "2026-12-18T20:05:02+00:00",
  "days": 3,
  "count": 5,
  "new_this_run": 1,
  "jobs": [
+  {
+   "id": "gh-toast-8494903",
+   "key": "toast|senior analytics engineer product analytics",
+   "company": "Toast",
+   "title": "Senior Analytics Engineer, Product Analytics ",
+   "location": "Remote, US ",
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8494903",
+   "source": "Greenhouse",
+   "posted": "2026-12-18",
+   "board": "gh:toast",
+   "date_is_first_published": true,
+   "location_scope": "core",
+   "first_seen": "2026-12-18T20:05:02+00:00"
+  },
   {
    "id": "amazon-10632155",
    "key": "amazon com|robotics data engineer frontier ai robotics far",
@@ -62,19 +76,6 @@
    "board": "workday:capitalone",
    "location_scope": "extended",
    "first_seen": "2026-12-17T23:36:16+00:00"
-  },
-  {
-   "id": "amazon-10632128",
-   "key": "amazon com|data engineer i veritas security tools foundation",
-   "company": "Amazon",
-   "title": "Data Engineer I, Veritas, Security Tools Foundation",
-   "location": "Seattle, Washington, USA",
-   "url": "https://www.amazon.jobs/en/jobs/10632128/data-engineer-i-veritas-security-tools-foundation",
-   "source": "Web",
-   "posted": "2026-12-17",
-   "board": "amazon:data engineer",
-   "location_scope": "core",
-   "first_seen": "2026-12-17T20:00:03+00:00"
   }
  ]
 }

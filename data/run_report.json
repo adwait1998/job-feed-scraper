@@ -11,7 +11,7 @@
   "ashby:linear": 32,
   "ashby:nerdwallet": 20,
   "ashby:notion": 173,
-  "ashby:openai": 908,
+  "ashby:openai": 907,
   "ashby:perplexity": 152,
   "ashby:plaid": 129,
   "ashby:ramp": 183,
@@ -60,12 +60,12 @@
   "gh:scaleai": 152,
   "gh:sofi": 67,
   "gh:squarespace": 20,
-  "gh:stripe": 742,
+  "gh:stripe": 741,
   "gh:toast": 306,
   "gh:twilio": 103,
   "gh:vercel": 82,
   "gh:verkada": 361,
-  "gh:waymo": 314,
+  "gh:waymo": 313,
   "gh:webflow": 0,
   "lever:spotify": 0
  },
@@ -74,8 +74,8 @@
   "location_ok": 124,
   "new": 0,
   "title_ok": 159,
-  "total": 15581
+  "total": 15578
  },
  "failed": {},
- "ran_at": "2026-12-19T08:34:32+00:00"
+ "ran_at": "2026-12-19T14:38:39+00:00"
 }

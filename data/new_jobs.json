@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-19T18:49:24+00:00",
+ "generated_at": "2026-12-19T22:04:27+00:00",
  "days": 3,
- "count": 3,
+ "count": 2,
  "new_this_run": 0,
  "jobs": [
   {
@@ -29,20 +29,6 @@
    "board": "amazon:data engineer",
    "location_scope": "core",
    "first_seen": "2026-12-18T23:39:48+00:00"
-  },
-  {
-   "id": "gh-toast-8494903",
-   "key": "toast|senior analytics engineer product analytics",
-   "company": "Toast",
-   "title": "Senior Analytics Engineer, Product Analytics ",
-   "location": "Remote, US ",
-   "url": "https://careers.toasttab.com/jobs?gh_jid=8494903",
-   "source": "Greenhouse",
-   "posted": "2026-12-18",
-   "board": "gh:toast",
-   "date_is_first_published": true,
-   "location_scope": "core",
-   "first_seen": "2026-12-18T20:05:02+00:00"
   }
  ]
 }

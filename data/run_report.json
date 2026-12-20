@@ -26,12 +26,12 @@
   "gh:andurilindustries": 2644,
   "gh:anthropic": 725,
   "gh:asana": 116,
-  "gh:brex": 283,
+  "gh:brex": 278,
   "gh:carta": 62,
   "gh:chime": 76,
   "gh:cloudflare": 560,
   "gh:coinbase": 221,
-  "gh:databricks": 745,
+  "gh:databricks": 744,
   "gh:datadog": 392,
   "gh:discord": 23,
   "gh:doordashusa": 388,
@@ -56,39 +56,26 @@
   "gh:reddit": 175,
   "gh:robinhood": 215,
   "gh:roblox": 257,
-  "gh:samsara": 312,
+  "gh:samsara": 308,
   "gh:scaleai": 152,
   "gh:sofi": 67,
   "gh:squarespace": 20,
   "gh:stripe": 741,
   "gh:toast": 306,
   "gh:twilio": 103,
-  "gh:vercel": 82,
+  "gh:vercel": 81,
   "gh:verkada": 361,
   "gh:waymo": 312,
   "gh:webflow": 0,
-  "lever:spotify": 0,
-  "workday:capitalone:data engineer": 120,
-  "workday:salesforce:data platform": 120
+  "lever:spotify": 0
  },
  "counts": {
-  "fresh": 9,
-  "location_ok": 126,
+  "fresh": 7,
+  "location_ok": 124,
   "new": 0,
-  "title_ok": 162,
-  "total": 15810
+  "title_ok": 159,
+  "total": 15559
  },
- "failed": {
-  "workday:adobe:data engineer": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs",
-  "workday:adobe:data platform": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs",
-  "workday:capitalone:data platform": "HTTPError: 500 Server Error: Internal Server Error for url: https://capitalone.wd12.myworkdayjobs.com/wday/cxs/capitalone/Capital_One/jobs",
-  "workday:intel:data engineer": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs",
-  "workday:intel:data platform": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs",
-  "workday:nvidia:data engineer": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
-  "workday:nvidia:data platform": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
-  "workday:salesforce:data engineer": "HTTPError: 500 Server Error: Internal Server Error for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs",
-  "workday:workday:data engineer": "HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs",
-  "workday:workday:data platform": "HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs"
- },
- "ran_at": "2026-12-20T12:14:01+00:00"
+ "failed": {},
+ "ran_at": "2026-12-20T17:19:48+00:00"
 }

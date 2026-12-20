@@ -50,17 +50,17 @@
   "gh:mongodb": 455,
   "gh:nextdoor": 27,
   "gh:nuro": 92,
-  "gh:okta": 331,
+  "gh:okta": 330,
   "gh:peloton": 50,
   "gh:pinterest": 129,
   "gh:reddit": 175,
   "gh:robinhood": 215,
   "gh:roblox": 257,
-  "gh:samsara": 308,
+  "gh:samsara": 309,
   "gh:scaleai": 152,
   "gh:sofi": 67,
   "gh:squarespace": 20,
-  "gh:stripe": 741,
+  "gh:stripe": 740,
   "gh:toast": 306,
   "gh:twilio": 103,
   "gh:vercel": 81,
@@ -74,8 +74,8 @@
   "location_ok": 124,
   "new": 0,
   "title_ok": 159,
-  "total": 15559
+  "total": 15558
  },
  "failed": {},
- "ran_at": "2026-12-20T17:19:48+00:00"
+ "ran_at": "2026-12-20T20:44:07+00:00"
 }

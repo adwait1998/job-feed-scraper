@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-19T22:04:27+00:00",
+ "generated_at": "2026-12-20T00:54:07+00:00",
  "days": 3,
- "count": 2,
+ "count": 1,
  "new_this_run": 0,
  "jobs": [
   {
@@ -16,19 +16,6 @@
    "board": "amazon:data engineer",
    "location_scope": "core",
    "first_seen": "2026-12-19T02:39:23+00:00"
-  },
-  {
-   "id": "amazon-10632509",
-   "key": "amazon com|data engineer ii advertising marketing performance intelligence",
-   "company": "Amazon",
-   "title": "Data Engineer II, Advertising & Marketing Performance Intelligence",
-   "location": "Seattle, Washington, USA",
-   "url": "https://www.amazon.jobs/en/jobs/10632509/data-engineer-ii-advertising-marketing-performance-intelligence",
-   "source": "Web",
-   "posted": "2026-12-18",
-   "board": "amazon:data engineer",
-   "location_scope": "core",
-   "first_seen": "2026-12-18T23:39:48+00:00"
   }
  ]
 }

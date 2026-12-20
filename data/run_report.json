@@ -10,7 +10,7 @@
   "ashby:elevenlabs": 87,
   "ashby:linear": 32,
   "ashby:nerdwallet": 20,
-  "ashby:notion": 173,
+  "ashby:notion": 172,
   "ashby:openai": 906,
   "ashby:perplexity": 152,
   "ashby:plaid": 129,
@@ -56,7 +56,7 @@
   "gh:reddit": 175,
   "gh:robinhood": 215,
   "gh:roblox": 256,
-  "gh:samsara": 313,
+  "gh:samsara": 312,
   "gh:scaleai": 152,
   "gh:sofi": 67,
   "gh:squarespace": 20,
@@ -70,12 +70,12 @@
   "lever:spotify": 0
  },
  "counts": {
-  "fresh": 10,
+  "fresh": 7,
   "location_ok": 124,
   "new": 0,
   "title_ok": 159,
-  "total": 15576
+  "total": 15574
  },
  "failed": {},
- "ran_at": "2026-12-19T22:04:27+00:00"
+ "ran_at": "2026-12-20T00:54:07+00:00"
 }

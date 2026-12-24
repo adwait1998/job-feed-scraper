@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-23T21:56:08+00:00",
+ "generated_at": "2026-12-24T02:34:02+00:00",
  "days": 3,
- "count": 2,
+ "count": 1,
  "new_this_run": 0,
  "jobs": [
   {
@@ -17,22 +17,6 @@
    "date_is_first_published": true,
    "location_scope": "core",
    "first_seen": "2026-12-23T02:55:39+00:00"
-  },
-  {
-   "id": "amazon-10636036",
-   "key": "amazon com|software development engineer aws data services early career 2027 us",
-   "company": "Amazon",
-   "title": "Software Development Engineer, AWS Data Services, Early Career - 2027 (US)",
-   "location": "Seattle, Washington, USA",
-   "url": "https://www.amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us",
-   "source": "Web",
-   "posted": "2026-12-22",
-   "board": "amazon:software development engineer data",
-   "location_scope": "core",
-   "also_ids": [
-    "amazon-10636036"
-   ],
-   "first_seen": "2026-12-22T22:27:00+00:00"
   }
  ]
 }

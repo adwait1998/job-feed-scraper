@@ -1,22 +1,7 @@
 {
- "generated_at": "2026-12-24T02:34:02+00:00",
+ "generated_at": "2026-12-24T09:21:43+00:00",
  "days": 3,
- "count": 1,
+ "count": 0,
  "new_this_run": 0,
- "jobs": [
-  {
-   "id": "gh-robinhood-8502582",
-   "key": "robinhood|analytics engineer platforms data science",
-   "company": "Robinhood",
-   "title": "Analytics Engineer, Platforms Data Science",
-   "location": "Menlo Park, CA",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8502582?t=gh_src=&gh_jid=8502582",
-   "source": "Greenhouse",
-   "posted": "2026-12-22",
-   "board": "gh:robinhood",
-   "date_is_first_published": true,
-   "location_scope": "core",
-   "first_seen": "2026-12-23T02:55:39+00:00"
-  }
- ]
+ "jobs": []
 }

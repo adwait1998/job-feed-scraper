@@ -52,11 +52,11 @@
   "gh:nuro": 99,
   "gh:okta": 314,
   "gh:peloton": 56,
-  "gh:pinterest": 139,
+  "gh:pinterest": 136,
   "gh:reddit": 170,
   "gh:robinhood": 218,
   "gh:roblox": 255,
-  "gh:samsara": 308,
+  "gh:samsara": 312,
   "gh:scaleai": 145,
   "gh:sofi": 70,
   "gh:squarespace": 28,
@@ -74,8 +74,8 @@
   "location_ok": 120,
   "new": 0,
   "title_ok": 150,
-  "total": 15438
+  "total": 15439
  },
  "failed": {},
- "ran_at": "2026-12-25T09:30:08+00:00"
+ "ran_at": "2026-12-25T16:50:57+00:00"
 }

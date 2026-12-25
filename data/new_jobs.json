@@ -1,24 +1,7 @@
 {
- "generated_at": "2026-12-25T16:50:57+00:00",
+ "generated_at": "2026-12-25T21:56:02+00:00",
  "days": 3,
- "count": 1,
+ "count": 0,
  "new_this_run": 0,
- "jobs": [
-  {
-   "id": "amazon-10637392",
-   "key": "amazon com|senior data engineer leo telemetry platform",
-   "company": "Amazon",
-   "title": "Senior Data Engineer, Leo Telemetry Platform",
-   "location": "Redmond, Washington, USA",
-   "url": "https://www.amazon.jobs/en/jobs/10637392/senior-data-engineer-leo-telemetry-platform",
-   "source": "Web",
-   "posted": "2026-12-24",
-   "board": "amazon:data engineer",
-   "location_scope": "core",
-   "also_ids": [
-    "amazon-10637392"
-   ],
-   "first_seen": "2026-12-24T16:51:04+00:00"
-  }
- ]
+ "jobs": []
 }

@@ -56,7 +56,7 @@
   "gh:reddit": 170,
   "gh:robinhood": 218,
   "gh:roblox": 254,
-  "gh:samsara": 312,
+  "gh:samsara": 311,
   "gh:scaleai": 145,
   "gh:sofi": 70,
   "gh:squarespace": 28,
@@ -70,12 +70,12 @@
   "lever:spotify": 0
  },
  "counts": {
-  "fresh": 10,
+  "fresh": 3,
   "location_ok": 120,
   "new": 0,
   "title_ok": 150,
-  "total": 15437
+  "total": 15436
  },
  "failed": {},
- "ran_at": "2026-12-25T21:56:02+00:00"
+ "ran_at": "2026-12-26T02:18:12+00:00"
 }

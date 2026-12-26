@@ -23,8 +23,8 @@
   "gh:affirm": 202,
   "gh:airbnb": 198,
   "gh:airtable": 10,
-  "gh:andurilindustries": 2649,
-  "gh:anthropic": 736,
+  "gh:andurilindustries": 2646,
+  "gh:anthropic": 738,
   "gh:asana": 117,
   "gh:brex": 283,
   "gh:carta": 60,
@@ -50,7 +50,7 @@
   "gh:mongodb": 441,
   "gh:nextdoor": 34,
   "gh:nuro": 99,
-  "gh:okta": 314,
+  "gh:okta": 313,
   "gh:peloton": 56,
   "gh:pinterest": 135,
   "gh:reddit": 170,
@@ -61,7 +61,7 @@
   "gh:sofi": 70,
   "gh:squarespace": 28,
   "gh:stripe": 721,
-  "gh:toast": 306,
+  "gh:toast": 307,
   "gh:twilio": 111,
   "gh:vercel": 81,
   "gh:verkada": 364,
@@ -74,8 +74,8 @@
   "location_ok": 120,
   "new": 0,
   "title_ok": 150,
-  "total": 15433
+  "total": 15432
  },
  "failed": {},
- "ran_at": "2026-12-26T15:40:10+00:00"
+ "ran_at": "2026-12-26T19:42:46+00:00"
 }

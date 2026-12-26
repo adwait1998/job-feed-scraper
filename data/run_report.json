@@ -17,7 +17,7 @@
   "ashby:ramp": 178,
   "ashby:replit": 31,
   "ashby:runway-ml": 22,
-  "ashby:snowflake": 399,
+  "ashby:snowflake": 398,
   "ashby:supabase": 78,
   "ashby:thumbtack": 32,
   "gh:affirm": 202,
@@ -41,7 +41,7 @@
   "gh:faire": 69,
   "gh:figma": 152,
   "gh:fivetran": 170,
-  "gh:flexport": 231,
+  "gh:flexport": 232,
   "gh:gemini": 5,
   "gh:gitlab": 246,
   "gh:gusto": 87,
@@ -52,7 +52,7 @@
   "gh:nuro": 99,
   "gh:okta": 314,
   "gh:peloton": 56,
-  "gh:pinterest": 136,
+  "gh:pinterest": 135,
   "gh:reddit": 170,
   "gh:robinhood": 218,
   "gh:roblox": 254,
@@ -74,8 +74,8 @@
   "location_ok": 120,
   "new": 0,
   "title_ok": 150,
-  "total": 15436
+  "total": 15435
  },
  "failed": {},
- "ran_at": "2026-12-26T02:18:12+00:00"
+ "ran_at": "2026-12-26T09:03:34+00:00"
 }

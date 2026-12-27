@@ -4,7 +4,7 @@
   "amazon:data platform": 100,
   "amazon:software development engineer data": 41,
   "ashby:applied": 239,
-  "ashby:clickhouse": 228,
+  "ashby:clickhouse": 229,
   "ashby:cohere": 141,
   "ashby:confluent": 0,
   "ashby:elevenlabs": 66,
@@ -54,13 +54,13 @@
   "gh:peloton": 56,
   "gh:pinterest": 135,
   "gh:reddit": 170,
-  "gh:robinhood": 217,
+  "gh:robinhood": 218,
   "gh:roblox": 254,
-  "gh:samsara": 324,
+  "gh:samsara": 319,
   "gh:scaleai": 150,
   "gh:sofi": 70,
   "gh:squarespace": 28,
-  "gh:stripe": 721,
+  "gh:stripe": 722,
   "gh:toast": 307,
   "gh:twilio": 111,
   "gh:vercel": 81,
@@ -74,8 +74,8 @@
   "location_ok": 120,
   "new": 0,
   "title_ok": 150,
-  "total": 15447
+  "total": 15445
  },
  "failed": {},
- "ran_at": "2026-12-27T09:26:32+00:00"
+ "ran_at": "2026-12-27T16:37:57+00:00"
 }

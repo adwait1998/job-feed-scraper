@@ -31,7 +31,7 @@
   "gh:chime": 75,
   "gh:cloudflare": 541,
   "gh:coinbase": 214,
-  "gh:databricks": 719,
+  "gh:databricks": 717,
   "gh:datadog": 375,
   "gh:discord": 27,
   "gh:doordashusa": 395,
@@ -56,8 +56,8 @@
   "gh:reddit": 170,
   "gh:robinhood": 217,
   "gh:roblox": 254,
-  "gh:samsara": 314,
-  "gh:scaleai": 145,
+  "gh:samsara": 324,
+  "gh:scaleai": 150,
   "gh:sofi": 70,
   "gh:squarespace": 28,
   "gh:stripe": 721,
@@ -74,8 +74,8 @@
   "location_ok": 120,
   "new": 0,
   "title_ok": 150,
-  "total": 15434
+  "total": 15447
  },
  "failed": {},
- "ran_at": "2026-12-27T02:32:10+00:00"
+ "ran_at": "2026-12-27T09:26:32+00:00"
 }

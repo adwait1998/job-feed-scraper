@@ -17,7 +17,7 @@
   "ashby:ramp": 178,
   "ashby:replit": 31,
   "ashby:runway-ml": 22,
-  "ashby:snowflake": 391,
+  "ashby:snowflake": 392,
   "ashby:supabase": 76,
   "ashby:thumbtack": 32,
   "gh:affirm": 197,
@@ -31,8 +31,8 @@
   "gh:chime": 75,
   "gh:cloudflare": 536,
   "gh:coinbase": 211,
-  "gh:databricks": 700,
-  "gh:datadog": 374,
+  "gh:databricks": 695,
+  "gh:datadog": 375,
   "gh:discord": 26,
   "gh:doordashusa": 395,
   "gh:dropbox": 84,
@@ -47,7 +47,7 @@
   "gh:gusto": 85,
   "gh:instacart": 69,
   "gh:lyft": 149,
-  "gh:mongodb": 436,
+  "gh:mongodb": 433,
   "gh:nextdoor": 34,
   "gh:nuro": 99,
   "gh:okta": 308,
@@ -56,7 +56,7 @@
   "gh:reddit": 167,
   "gh:robinhood": 214,
   "gh:roblox": 252,
-  "gh:samsara": 318,
+  "gh:samsara": 317,
   "gh:scaleai": 151,
   "gh:sofi": 75,
   "gh:squarespace": 28,
@@ -72,10 +72,10 @@
  "counts": {
   "fresh": 3,
   "location_ok": 120,
-  "new": 2,
+  "new": 0,
   "title_ok": 150,
-  "total": 15356
+  "total": 15349
  },
  "failed": {},
- "ran_at": "2026-12-29T02:21:50+00:00"
+ "ran_at": "2026-12-29T10:00:04+00:00"
 }

@@ -1,9 +1,22 @@
 {
- "generated_at": "2026-12-30T11:16:00+00:00",
+ "generated_at": "2026-12-30T18:27:53+00:00",
  "days": 3,
  "count": 3,
- "new_this_run": 0,
+ "new_this_run": 1,
  "jobs": [
+  {
+   "id": "amazon-10639348",
+   "key": "amazon com|data engineer ii leo gis geospatial team",
+   "company": "Amazon",
+   "title": "Data Engineer II, LEO GIS Geospatial Team",
+   "location": "Bellevue, Washington, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10639348/data-engineer-ii-leo-gis-geospatial-team",
+   "source": "Web",
+   "posted": "2026-12-30",
+   "board": "amazon:data engineer",
+   "location_scope": "core",
+   "first_seen": "2026-12-30T18:27:53+00:00"
+  },
   {
    "id": "gh-verkada-5331670007",
    "key": "verkada|analytics engineer",
@@ -30,20 +43,6 @@
    "board": "amazon:software development engineer data",
    "location_scope": "core",
    "first_seen": "2026-12-29T23:30:38+00:00"
-  },
-  {
-   "id": "gh-roblox-8042572",
-   "key": "roblox|senior software engineer data infrastructure",
-   "company": "Roblox",
-   "title": "Senior Software Engineer, Data Infrastructure",
-   "location": "San Mateo, CA, United States",
-   "url": "https://careers.roblox.com/jobs/8042572?gh_jid=8042572",
-   "source": "Greenhouse",
-   "posted": "2026-12-29",
-   "board": "gh:roblox",
-   "date_is_first_published": true,
-   "location_scope": "core",
-   "first_seen": "2026-12-29T17:56:43+00:00"
   }
  ]
 }

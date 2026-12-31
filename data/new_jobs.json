@@ -1,9 +1,35 @@
 {
- "generated_at": "2026-12-31T14:24:07+00:00",
+ "generated_at": "2026-12-31T21:03:27+00:00",
  "days": 3,
- "count": 3,
- "new_this_run": 0,
+ "count": 4,
+ "new_this_run": 2,
  "jobs": [
+  {
+   "id": "amazon-10640249",
+   "key": "amazon com|data engineer iii amz10587220",
+   "company": "Amazon",
+   "title": "Data Engineer III - AMZ10587220",
+   "location": "Austin, Texas, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10640249/data-engineer-iii-amz10587220",
+   "source": "Web",
+   "posted": "2026-12-31",
+   "board": "amazon:data engineer",
+   "location_scope": "core",
+   "first_seen": "2026-12-31T21:03:27+00:00"
+  },
+  {
+   "id": "amazon-10639578",
+   "key": "amazon com|data engineer iii amz10618413",
+   "company": "Amazon",
+   "title": "Data Engineer III - AMZ10618413",
+   "location": "Austin, Texas, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10639578/data-engineer-iii-amz10618413",
+   "source": "Web",
+   "posted": "2026-12-30",
+   "board": "amazon:data engineer",
+   "location_scope": "core",
+   "first_seen": "2026-12-31T21:03:27+00:00"
+  },
   {
    "id": "amazon-10638243",
    "key": "amazon com|data engineer aws product bi",
@@ -29,19 +55,6 @@
    "board": "amazon:data engineer",
    "location_scope": "core",
    "first_seen": "2026-12-31T00:01:35+00:00"
-  },
-  {
-   "id": "amazon-10639348",
-   "key": "amazon com|data engineer ii leo gis geospatial team",
-   "company": "Amazon",
-   "title": "Data Engineer II, LEO GIS Geospatial Team",
-   "location": "Bellevue, Washington, USA",
-   "url": "https://www.amazon.jobs/en/jobs/10639348/data-engineer-ii-leo-gis-geospatial-team",
-   "source": "Web",
-   "posted": "2026-12-30",
-   "board": "amazon:data engineer",
-   "location_scope": "core",
-   "first_seen": "2026-12-30T18:27:53+00:00"
   }
  ]
 }

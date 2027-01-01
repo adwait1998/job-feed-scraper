@@ -23,7 +23,7 @@
   "gh:affirm": 194,
   "gh:airbnb": 197,
   "gh:airtable": 10,
-  "gh:andurilindustries": 2637,
+  "gh:andurilindustries": 2638,
   "gh:anthropic": 736,
   "gh:asana": 116,
   "gh:brex": 283,
@@ -52,11 +52,11 @@
   "gh:nuro": 99,
   "gh:okta": 306,
   "gh:peloton": 56,
-  "gh:pinterest": 135,
+  "gh:pinterest": 136,
   "gh:reddit": 167,
   "gh:robinhood": 199,
   "gh:roblox": 251,
-  "gh:samsara": 304,
+  "gh:samsara": 306,
   "gh:scaleai": 152,
   "gh:sofi": 78,
   "gh:squarespace": 27,
@@ -74,8 +74,8 @@
   "location_ok": 123,
   "new": 0,
   "title_ok": 153,
-  "total": 15244
+  "total": 15248
  },
  "failed": {},
- "ran_at": "2027-01-01T09:41:28+00:00"
+ "ran_at": "2027-01-01T17:43:31+00:00"
 }

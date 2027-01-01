@@ -1,34 +1,7 @@
 {
- "generated_at": "2027-01-01T17:43:31+00:00",
+ "generated_at": "2027-01-01T22:53:00+00:00",
  "days": 3,
- "count": 2,
+ "count": 0,
  "new_this_run": 0,
- "jobs": [
-  {
-   "id": "amazon-10640249",
-   "key": "amazon com|data engineer iii amz10587220",
-   "company": "Amazon",
-   "title": "Data Engineer III - AMZ10587220",
-   "location": "Austin, Texas, USA",
-   "url": "https://www.amazon.jobs/en/jobs/10640249/data-engineer-iii-amz10587220",
-   "source": "Web",
-   "posted": "2026-12-31",
-   "board": "amazon:data engineer",
-   "location_scope": "core",
-   "first_seen": "2026-12-31T21:03:27+00:00"
-  },
-  {
-   "id": "amazon-10639578",
-   "key": "amazon com|data engineer iii amz10618413",
-   "company": "Amazon",
-   "title": "Data Engineer III - AMZ10618413",
-   "location": "Austin, Texas, USA",
-   "url": "https://www.amazon.jobs/en/jobs/10639578/data-engineer-iii-amz10618413",
-   "source": "Web",
-   "posted": "2026-12-30",
-   "board": "amazon:data engineer",
-   "location_scope": "core",
-   "first_seen": "2026-12-31T21:03:27+00:00"
-  }
- ]
+ "jobs": []
 }

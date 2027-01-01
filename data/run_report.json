@@ -4,7 +4,7 @@
   "amazon:data platform": 100,
   "amazon:software development engineer data": 43,
   "ashby:applied": 233,
-  "ashby:clickhouse": 229,
+  "ashby:clickhouse": 230,
   "ashby:cohere": 139,
   "ashby:confluent": 0,
   "ashby:elevenlabs": 63,
@@ -23,7 +23,7 @@
   "gh:affirm": 194,
   "gh:airbnb": 197,
   "gh:airtable": 10,
-  "gh:andurilindustries": 2638,
+  "gh:andurilindustries": 2639,
   "gh:anthropic": 736,
   "gh:asana": 116,
   "gh:brex": 283,
@@ -40,7 +40,7 @@
   "gh:elastic": 293,
   "gh:faire": 70,
   "gh:figma": 152,
-  "gh:fivetran": 169,
+  "gh:fivetran": 168,
   "gh:flexport": 236,
   "gh:gemini": 5,
   "gh:gitlab": 242,
@@ -54,13 +54,13 @@
   "gh:peloton": 56,
   "gh:pinterest": 136,
   "gh:reddit": 167,
-  "gh:robinhood": 199,
-  "gh:roblox": 251,
-  "gh:samsara": 306,
+  "gh:robinhood": 201,
+  "gh:roblox": 247,
+  "gh:samsara": 309,
   "gh:scaleai": 152,
   "gh:sofi": 78,
   "gh:squarespace": 27,
-  "gh:stripe": 717,
+  "gh:stripe": 716,
   "gh:toast": 283,
   "gh:twilio": 111,
   "gh:vercel": 80,
@@ -70,12 +70,12 @@
   "lever:spotify": 0
  },
  "counts": {
-  "fresh": 9,
-  "location_ok": 123,
+  "fresh": 8,
+  "location_ok": 121,
   "new": 0,
-  "title_ok": 153,
-  "total": 15248
+  "title_ok": 151,
+  "total": 15249
  },
  "failed": {},
- "ran_at": "2027-01-01T17:43:31+00:00"
+ "ran_at": "2027-01-01T22:53:00+00:00"
 }

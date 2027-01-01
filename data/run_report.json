@@ -7,7 +7,7 @@
   "ashby:clickhouse": 229,
   "ashby:cohere": 139,
   "ashby:confluent": 0,
-  "ashby:elevenlabs": 66,
+  "ashby:elevenlabs": 64,
   "ashby:linear": 31,
   "ashby:nerdwallet": 19,
   "ashby:notion": 174,
@@ -47,16 +47,16 @@
   "gh:gusto": 85,
   "gh:instacart": 69,
   "gh:lyft": 155,
-  "gh:mongodb": 431,
+  "gh:mongodb": 427,
   "gh:nextdoor": 34,
   "gh:nuro": 99,
-  "gh:okta": 307,
+  "gh:okta": 306,
   "gh:peloton": 56,
   "gh:pinterest": 135,
   "gh:reddit": 167,
   "gh:robinhood": 214,
   "gh:roblox": 251,
-  "gh:samsara": 306,
+  "gh:samsara": 303,
   "gh:scaleai": 152,
   "gh:sofi": 78,
   "gh:squarespace": 27,
@@ -70,12 +70,12 @@
   "lever:spotify": 0
  },
  "counts": {
-  "fresh": 10,
+  "fresh": 9,
   "location_ok": 122,
-  "new": 2,
+  "new": 0,
   "title_ok": 152,
-  "total": 15270
+  "total": 15260
  },
  "failed": {},
- "ran_at": "2026-12-31T21:03:27+00:00"
+ "ran_at": "2027-01-01T01:53:54+00:00"
 }

@@ -1,7 +1,7 @@
 {
- "generated_at": "2027-01-01T01:53:54+00:00",
+ "generated_at": "2027-01-01T09:41:28+00:00",
  "days": 3,
- "count": 3,
+ "count": 2,
  "new_this_run": 0,
  "jobs": [
   {
@@ -29,19 +29,6 @@
    "board": "amazon:data engineer",
    "location_scope": "core",
    "first_seen": "2026-12-31T21:03:27+00:00"
-  },
-  {
-   "id": "amazon-10638243",
-   "key": "amazon com|data engineer aws product bi",
-   "company": "Amazon",
-   "title": "Data Engineer, AWS Product BI",
-   "location": "Seattle, Washington, USA",
-   "url": "https://www.amazon.jobs/en/jobs/10638243/data-engineer-aws-product-bi",
-   "source": "Web",
-   "posted": "2026-12-31",
-   "board": "amazon:data engineer",
-   "location_scope": "core",
-   "first_seen": "2026-12-31T06:08:47+00:00"
   }
  ]
 }

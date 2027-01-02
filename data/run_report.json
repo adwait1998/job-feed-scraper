@@ -24,13 +24,13 @@
   "gh:airbnb": 197,
   "gh:airtable": 10,
   "gh:andurilindustries": 2639,
-  "gh:anthropic": 736,
+  "gh:anthropic": 737,
   "gh:asana": 116,
   "gh:brex": 283,
   "gh:carta": 60,
   "gh:chime": 75,
   "gh:cloudflare": 531,
-  "gh:coinbase": 211,
+  "gh:coinbase": 210,
   "gh:databricks": 683,
   "gh:datadog": 373,
   "gh:discord": 26,
@@ -40,10 +40,10 @@
   "gh:elastic": 293,
   "gh:faire": 70,
   "gh:figma": 152,
-  "gh:fivetran": 168,
+  "gh:fivetran": 169,
   "gh:flexport": 236,
   "gh:gemini": 5,
-  "gh:gitlab": 242,
+  "gh:gitlab": 240,
   "gh:gusto": 85,
   "gh:instacart": 69,
   "gh:lyft": 155,
@@ -56,7 +56,7 @@
   "gh:reddit": 167,
   "gh:robinhood": 201,
   "gh:roblox": 247,
-  "gh:samsara": 309,
+  "gh:samsara": 311,
   "gh:scaleai": 152,
   "gh:sofi": 78,
   "gh:squarespace": 27,
@@ -70,12 +70,12 @@
   "lever:spotify": 0
  },
  "counts": {
-  "fresh": 8,
+  "fresh": 5,
   "location_ok": 121,
   "new": 0,
   "title_ok": 151,
-  "total": 15249
+  "total": 15250
  },
  "failed": {},
- "ran_at": "2027-01-01T22:53:00+00:00"
+ "ran_at": "2027-01-02T03:25:15+00:00"
 }

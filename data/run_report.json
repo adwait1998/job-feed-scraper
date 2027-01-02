@@ -52,7 +52,7 @@
   "gh:nuro": 99,
   "gh:okta": 306,
   "gh:peloton": 56,
-  "gh:pinterest": 136,
+  "gh:pinterest": 135,
   "gh:reddit": 167,
   "gh:robinhood": 201,
   "gh:roblox": 247,
@@ -61,7 +61,7 @@
   "gh:sofi": 78,
   "gh:squarespace": 27,
   "gh:stripe": 716,
-  "gh:toast": 283,
+  "gh:toast": 282,
   "gh:twilio": 111,
   "gh:vercel": 80,
   "gh:verkada": 366,
@@ -74,8 +74,8 @@
   "location_ok": 121,
   "new": 0,
   "title_ok": 151,
-  "total": 15250
+  "total": 15248
  },
  "failed": {},
- "ran_at": "2027-01-02T03:25:15+00:00"
+ "ran_at": "2027-01-02T10:50:13+00:00"
 }
